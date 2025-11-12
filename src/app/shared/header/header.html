@@ -1,0 +1,34 @@
+<nav class="navbar navbar-expand-lg navbar-light bg-dark shadow-sm sticky-top">
+  <div class="container-fluid">
+    
+    <a class="navbar-brand text-white fw-bold" routerLink="/inicio">Mi Portfolio</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav" aria-controls="menuNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menuNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+        <li class="nav-item">
+          <a class="nav-link text-white" routerLink="/inicio" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">
+            Inicio
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-white" routerLink="/sobremi" routerLinkActive="active">
+            Sobre Mí
+          </a>
+        </li>
+        
+        <li class="nav-item">
+          <a class="nav-link text-white" routerLink="/proyectos" routerLinkActive="active">
+            Proyectos
+          </a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>

@@ -1,0 +1,51 @@
+<div class="container mt-5">
+  <h2 class="text-center mb-4">Mis Proyectos</h2>
+  
+  <p>Mis proyectos funciona</p> 
+  
+  @if (error) {
+    <div class="alert alert-danger text-center">
+      <p>{{ error }}</p>
+    </div>
+  } 
+  
+ 
+  @else {
+    <div class="row">
+      
+      @for (proyecto of proyectos; track proyecto.id) {
+        
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              
+              
+              <h5 class="card-title">{{ proyecto.titulo }}</h5>
+              <p class="card-text">{{ proyecto.descripcion }}</p>
+              <p class="card-text">{{ proyecto.asignatura }}</p>
+              <p class="card-text">Docente: {{ proyecto.docente }}</p>
+              
+              <div>
+                @for (tech of proyecto.tecnologias; track tech) {
+                  <span class="badge bg-secondary me-1">
+                    {{ tech }}
+                  </span>
+                }
+              </div>
+
+            </div>
+            <div class="card-footer">
+              
+              <a href="{{proyecto.linkRepositorio}}" class="btn btn-dark me-2" target="_blank">Repo</a>
+              
+              
+
+            </div>
+          </div>
+        </div>
+
+      } 
+    </div> 
+  }
+
+</div>

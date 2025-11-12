@@ -1,0 +1,21 @@
+[
+  {
+    "id": 1,
+    "titulo": "ProBiblio",
+    "descripcion": "Aplicación de gestion para Biblioteca usando CRUD con Java y JSP.",
+    "tecnologias": ["Java", "Spring", "MySQL", "Maven"],
+    "linkRepositorio": "https://github.com/Emanuel-Gmz/ProBiblio",
+	  "asignatura": "Programación I",
+	  "docente": "Casali Analia"
+
+},
+  {
+    "id": 2,
+    "titulo": "Portfolio Angular",
+    "descripcion": "Sitio web personal desarrollado con Angular 20.",
+    "tecnologias": ["Angular", "TypeScript"],
+    "linkRepositorio": "https://github.com/...",
+	  "asignatura": "Programación I",
+	  "docente": "Casali Analia"
+  }
+]

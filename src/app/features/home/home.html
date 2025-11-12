@@ -1,0 +1,36 @@
+<div class="container-fluid min-vh-100 d-flex align-items-center justify-content-center bg-light">
+  <div class="container text-center py-5">
+    
+    @if (datosPersonales) {
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          
+          <img [src]="datosPersonales.foto" 
+               alt="Foto de perfil" 
+               class="img-fluid rounded-circle shadow-lg mb-4" 
+               style="width: 150px; height: 150px; object-fit: cover;">
+          
+          <h1 class="display-3 fw-bolder text-dark mb-2">
+            ¡Hola! Soy {{ datosPersonales.nombre }}
+          </h1>
+          
+          <h2 class="lead fs-4 text-primary mb-4">
+            {{ datosPersonales.titulo }} en {{ datosPersonales.Institucion }}
+          </h2>
+          
+          <div class="d-grid gap-3 d-sm-flex justify-content-sm-center">
+            
+            <a routerLink="/misproyectos" class="btn btn-primary btn-lg px-4 shadow-sm">
+              Ver mis Proyectos
+            </a>
+
+            <a routerLink="/sobremi" class="btn btn-outline-secondary btn-lg px-4">
+              Conocer más sobre mí
+            </a>
+          </div>
+
+        </div>
+      </div>
+    }
+  </div>
+</div>
